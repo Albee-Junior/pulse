@@ -1,0 +1,20 @@
+{
+  "name": "pulse",
+  "version": "1.0.0",
+  "description": "A next-generation short-video social platform for learning and skill growth",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest",
+    "lint": "eslint"
+  },
+  "keywords": [
+    "social-media",
+    "learning",
+    "video",
+    "education"
+  ],
+  "author": "Albert Amedzi",
+  "license": "MIT"
+}
